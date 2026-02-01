@@ -1,0 +1,27 @@
+{
+  "name": "oled-pure-black",
+  "displayName": "MJHOLEDTheme",
+  "description": "A VS Code theme designed for OLED displays with pure #000000 blacks and vivid syntax highlights.",
+  "version": "0.1.0",
+  "publisher": "your-publisher-name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/oledTheme"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "keywords": ["oled", "dark", "pure black", "theme", "amoled"],
+  "icon": "",
+  "contributes": {
+    "themes": [
+      {
+        "label": "OLED Pure Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/oled-pure-black-color-theme.json"
+      }
+    ]
+  }
+}

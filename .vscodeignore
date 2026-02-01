@@ -1,0 +1,4 @@
+.vscode/**
+.claude/**
+.gitignore
+*.vsix
